@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A visual journey through the evolution of Fortnite, from its 2017 Battle Royale launch to the modern Fortnite experience.">
+<title>FORTNITE // EVOLUTION</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b12;--panel:#101622;--panel2:#151e2d;--text:#f4f7fb;--muted:#9ba8bb;--blue:#56d6ff;--purple:#9a7bff;--line:#273246}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:#080b12e8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1rem "Space Grotesk";letter-spacing:.16em}.brand span{color:var(--blue)}.nav-links{display:flex;gap:26px;font-size:.83rem;color:var(--muted)}.nav-links a:hover{color:var(--blue)}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#080b12 4%,#080b12e8 42%,#080b1260),url("https://i.insider.com/5a9ee5a25cc41021008b45ce?auto=webp&format=jpeg&width=1600") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:170px;background:linear-gradient(transparent,var(--bg))}
+.hero-content{position:relative;z-index:1;padding:100px 0}.eyebrow{color:var(--blue);font-size:.75rem;letter-spacing:.25em;font-weight:800;text-transform:uppercase}.hero h1{font:700 clamp(3.4rem,9vw,7.5rem)/.95 "Space Grotesk";letter-spacing:-.07em;margin:22px 0}.hero h1 span{color:var(--blue)}.hero p{max-width:590px;color:#c2ccda;font-size:1.08rem}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border-radius:8px;background:var(--blue);color:#071018;font-weight:800;font-size:.85rem}.btn.secondary{background:#ffffff12;color:white;border:1px solid #ffffff28}
+section{padding:95px 0}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font:700 clamp(2rem,5vw,3.5rem)/1.1 "Space Grotesk";letter-spacing:-.05em;margin:10px 0 14px}.section-head p,.muted{color:var(--muted)}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}.info-card h3{font:600 1.2rem "Space Grotesk";margin-top:0}.big-stat{font:700 2.7rem "Space Grotesk";color:var(--blue)}
+.timeline{position:relative;display:grid;gap:24px}.timeline:before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--blue),var(--purple),#344055)}
+.era{display:grid;grid-template-columns:40px 1fr;gap:22px;position:relative}.dot{width:14px;height:14px;border-radius:50%;background:var(--blue);margin:24px auto;box-shadow:0 0 0 7px #56d6ff20;z-index:1}.era-card{display:grid;grid-template-columns:1.1fr .9fr;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}.era-copy{padding:30px}.era-copy h3{font:700 1.7rem "Space Grotesk";margin:5px 0 10px}.era-copy p{color:var(--muted);margin:0 0 15px}.era-copy ul{padding-left:19px;color:#d5deea}.era-card img{width:100%;height:100%;min-height:260px;object-fit:cover}.tag{font-size:.7rem;color:var(--blue);letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px}.compare figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.compare img{width:100%;height:260px;object-fit:cover;display:block}.compare figcaption{padding:20px}.compare h3{font:600 1.1rem "Space Grotesk";margin:0 0 6px}.compare p{color:var(--muted);font-size:.9rem;margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:14px}.feature .number{font:700 1.7rem "Space Grotesk";color:var(--purple)}.feature h3{font:600 1.1rem "Space Grotesk";margin:8px 0}.feature p{color:var(--muted);font-size:.9rem;margin:0}
+.quote{padding:38px;border-radius:18px;background:linear-gradient(120deg,#14263a,#17152d);border:1px solid #ffffff18;font:600 clamp(1.3rem,3vw,2rem)/1.35 "Space Grotesk"}
+.sources{font-size:.85rem;color:var(--muted)}.sources a{color:var(--blue);text-decoration:underline}footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.8rem}
+@media(max-width:760px){.nav-links{gap:12px;font-size:.72rem}.hero{min-height:570px}.intro-grid,.compare,.feature-grid{grid-template-columns:1fr}.era-card{grid-template-columns:1fr}.era-card img{height:220px;min-height:0;grid-row:1}.era-copy{padding:24px}.nav-inner{height:auto;min-height:68px;gap:12px;flex-wrap:wrap;padding:14px 0}.nav-links{width:100%;justify-content:space-between}.timeline:before{left:12px}.era{grid-template-columns:26px 1fr;gap:12px}.dot{width:12px;height:12px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-inner">
+<a class="brand" href="#top">FORTNITE <span>//</span> EVOLUTION</a>
+<div class="nav-links"><a href="#origins">Origins</a><a href="#timeline">Timeline</a><a href="#compare">Then / Now</a><a href="#legacy">Legacy</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-content">
+<div class="eyebrow">2017 — 2026 · The game that kept changing</div>
+<h1>ONE GAME.<br><span>ENDLESS</span><br>ERAS.</h1>
+<p>From a simple island and a hundred players to a constantly evolving universe. Explore how Fortnite transformed its maps, mechanics, visuals and identity over the years.</p>
+<div class="hero-actions"><a class="btn" href="#timeline">Explore the timeline ↓</a><a class="btn secondary" href="#compare">See the difference</a></div>
+</div></header>
+
+<main>
+<section id="origins"><div class="wrap">
+<div class="section-head"><div class="eyebrow">01 / The beginning</div><h2>It started with one island.</h2><p>Fortnite began as a co-operative survival game called Save the World. In September 2017, Epic Games announced a free Battle Royale mode: 100 players, one large map, a Battle Bus, building and destructible environments. That combination became a global phenomenon.</p></div>
+<div class="intro-grid">
+<div class="info-card"><div class="big-stat">2017</div><h3>The Battle Royale launch</h3><p class="muted">The mode became free to play on 26 September 2017. The original experience was much simpler: a smaller-feeling island, a limited collection of weapons and items, and building as its defining mechanic.</p></div>
+<div class="info-card"><div class="big-stat">100</div><h3>Players. One winner.</h3><p class="muted">The core idea was easy to understand. Drop from the Battle Bus, collect gear, survive the storm and try to be the last player standing. Every match told a different story.</p></div>
+</div></div></section>
+
+<section id="timeline"><div class="wrap">
+<div class="section-head"><div class="eyebrow">02 / The timeline</div><h2>Seven chapters of change.</h2><p>Each era brought a new identity. Maps were rebuilt, movement changed, graphics improved and Fortnite grew beyond Battle Royale.</p></div>
+<div class="timeline">
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2017–2019 · Chapter 1</div><h3>The original phenomenon</h3><p>Chapter 1 established the Fortnite formula. The island was familiar and colourful, building was central to fights, and new locations gradually appeared. Tilted Towers, the meteor, the volcano and the rocket event made the map feel alive.</p><ul><li>Early locations such as Pleasant Park and Dusty Depot</li><li>Tilted Towers arrived in Season 2</li><li>Battle Passes, skins, emotes and seasonal events became key parts of the game</li><li>The chapter ended with the dramatic black hole event</li></ul></div><img src="https://i.insider.com/5a9ee5a25cc41021008b45ce?auto=webp&format=jpeg&width=1200" alt="Early Fortnite Battle Royale gameplay from the original era"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2019–2021 · Chapter 2</div><h3>A new island, a new scale</h3><p>Chapter 2 reset the setting with a fresh island and a stronger focus on water, fishing, swimming and vehicles. The game also leaned further into story-driven seasons and major crossovers.</p><ul><li>A brand-new island after The End</li><li>Swimming, fishing, boats and upgrade systems</li><li>Large collaborations, including the Marvel-themed Nexus War season</li><li>Live events became major shared moments</li></ul></div><img src="https://images.cgames.de/images/gsgp/290/fortnite-chapter-4-lumen-reflections_6208780.jpg" alt="Fortnite landscape showing later-generation environmental detail"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2021–2022 · Chapter 3</div><h3>Movement and visual upgrades</h3><p>Chapter 3 introduced a new island and made movement feel more expressive. Sliding and mantling changed how players navigated terrain, while visual upgrades made the world feel more detailed.</p><ul><li>Sliding and mantling expanded player movement</li><li>A new island with varied biomes</li><li>More detailed environments and effects</li><li>The island-flip finale created a memorable chapter transition</li></ul></div><img src="https://images.everyeye.it/img-notizie/fortnite-potenza-unreal-engine-5-video-comparativa-smartphone-ps5-v4-623097.jpg" alt="Fortnite Chapter 4 style environment with vivid foliage and lighting"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2022–2023 · Chapter 4</div><h3>A technical leap</h3><p>Fortnite made a major visual jump with Unreal Engine 5 features. Lighting, reflections and environmental detail became more ambitious. The game also expanded its creative tools, giving players more ways to build experiences.</p><ul><li>Unreal Engine 5 features such as Nanite and Lumen on supported platforms</li><li>New mobility and weapons across seasons</li><li>Creative development advanced toward UEFN</li><li>Fortnite OG brought the original island back for a limited-time return</li></ul></div><img src="https://images.cgames.de/images/gsgp/290/fortnite-chapter-4-lumen-reflections_6208780.jpg" alt="Fortnite environment showing reflective water and detailed scenery"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2023–2024 · Chapter 5</div><h3>More than Battle Royale</h3><p>Chapter 5 introduced a more realistic-looking island and new movement and weapon systems. Fortnite also became a wider entertainment platform with separate experiences that could feel like entirely different games.</p><ul><li>Weapon mods and a redesigned movement feel</li><li>LEGO Fortnite, Rocket Racing and Fortnite Festival arrived</li><li>More detailed landscapes, buildings and interiors</li><li>Collaborations became part of a much wider shared universe</li></ul></div><img src="https://media.estnn.com/main/2023/03/FortniteCH5Drop.jpg" alt="Fortnite Chapter 5 island viewed from above during a drop"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2024–2025 · Chapter 6</div><h3>New worlds and new ways to play</h3><p>Chapter 6 continued the fast-changing seasonal approach, bringing fresh themes, locations, weapons and story moments. Fortnite's identity was now much broader than a single Battle Royale map.</p><ul><li>New themed islands and seasonal environments</li><li>More experimentation with modes and limited-time events</li><li>Creative and creator-made islands continued to grow</li><li>Frequent collaborations kept the world changing</li></ul></div><img src="https://cdn-0001.qstv.on.epicgames.com/fqhDncYawJuwqvsUUq/image/screenshot_0.jpeg" alt="Fortnite creative environment with a detailed mansion and sunset lighting"></div></article>
+<article class="era"><div class="dot"></div><div class="era-card"><div class="era-copy"><div class="tag">2025–2026 · Chapter 7 and beyond</div><h3>The evolving Fortnite universe</h3><p>Fortnite continued to move through new chapter themes and shorter special events. In December 2026, Epic introduced Fortnite Infinite, marking a new naming era beyond the numbered chapter format.</p><ul><li>Chapter 7 ran from late 2025 into December 2026</li><li>Special mini-seasons and finale events added variety</li><li>Fortnite Infinite Season 1 began on 5 December 2026</li><li>The game continues to evolve rather than having a fixed ending</li></ul></div><img src="https://www.fortnite.com/news" alt="Fortnite official news page" onerror="this.style.display='none'"></div></article>
+</div></div></section>
+
+<section id="compare"><div class="wrap">
+<div class="section-head"><div class="eyebrow">03 / Then vs now</div><h2>Same idea. Different game.</h2><p>The biggest change is not just how Fortnite looks. Almost every part of the experience has expanded.</p></div>
+<div class="compare">
+<figure><img src="https://i.insider.com/5a9ee5a25cc41021008b45ce?auto=webp&format=jpeg&width=1200" alt="Fortnite gameplay from 2018"><figcaption><h3>THEN · 2017–2018</h3><p>Simple terrain, a smaller pool of weapons, basic movement and building at the centre of nearly every encounter.</p></figcaption></figure>
+<figure><img src="https://images.cgames.de/images/gsgp/290/fortnite-chapter-4-lumen-reflections_6208780.jpg" alt="Later Fortnite graphics and environment"><figcaption><h3>NOW · Modern Fortnite</h3><p>More detailed lighting and environments, expanded movement, evolving systems and multiple experiences under one Fortnite identity.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section id="legacy"><div class="wrap">
+<div class="section-head"><div class="eyebrow">04 / What changed?</div><h2>Fortnite became a platform.</h2><p>Its evolution can be understood through six major areas of change.</p></div>
+<div class="feature-grid">
+<div class="feature"><div class="number">01</div><h3>The map</h3><p>From a relatively simple island to constantly transformed worlds with distinct biomes, cities and story events.</p></div>
+<div class="feature"><div class="number">02</div><h3>The visuals</h3><p>Improved lighting, reflections, textures and environmental detail made the world feel more immersive.</p></div>
+<div class="feature"><div class="number">03</div><h3>Movement</h3><p>Sliding, mantling, sprinting and other mechanics changed how players travel, escape and fight.</p></div>
+<div class="feature"><div class="number">04</div><h3>Customisation</h3><p>Outfits, emotes, wraps, collaborations and seasonal rewards made personal style a huge part of Fortnite.</p></div>
+<div class="feature"><div class="number">05</div><h3>Game modes</h3><p>Creative, LEGO Fortnite, Rocket Racing and Festival expanded the game beyond the original Battle Royale format.</p></div>
+<div class="feature"><div class="number">06</div><h3>Community</h3><p>Live events, creator-made islands and shared cultural moments turned Fortnite into a social space as well as a game.</p></div>
+</div>
+<div style="height:26px"></div>
+<div class="quote">“Fortnite didn't just keep updating its map. It kept changing what Fortnite could be.”</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><div class="eyebrow">05 / The conclusion</div><h2>There is no final chapter.</h2><p>Fortnite's story is unusual because it is still being written. What began as a 100-player survival mode has grown into a constantly updated universe of competition, creativity, music, racing and social experiences. The biggest change is that Fortnite is no longer just one game mode — it is a place where many different kinds of games can exist.</p></div>
+<p class="sources">Research and further reading: <a href="https://www.fortnite.com/news/announcing-fortnite-battle-royale" target="_blank" rel="noopener">Epic Games: Battle Royale announcement</a> · <a href="https://www.fortnite.com/news/fortnite-battle-royale-goes-free" target="_blank" rel="noopener">Epic Games: free-to-play launch</a> · <a href="https://www.fortnite.com/news" target="_blank" rel="noopener">Official Fortnite news</a> · <a href="https://www.dexerto.com/fortnite/fortnite-seasons-in-order-start-end-dates-3061857/" target="_blank" rel="noopener">Season history reference</a>.</p>
+<p class="sources">Images are externally hosted and remain the property of their respective publishers or Epic Games. If an image stops loading, replace its URL with a locally saved image you have permission to use.</p>
+</div></section>
+</main>
+<footer><div class="wrap">FORTNITE // EVOLUTION · An independent fan-made history project. Not affiliated with Epic Games.</div></footer>
+<script>
+const links=document.querySelectorAll('.nav-links a');
+const sections=[...links].map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.style.color=link.getAttribute('href')==='#'+entry.target.id?'#56d6ff':'');}}),{rootMargin:'-35% 0px -55% 0px'});
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
